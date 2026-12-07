@@ -1,0 +1,77 @@
+# ============================================================================
+#  NerveTV: .gitignore
+# ----------------------------------------------------------------------------
+#  ALLOWLIST STYLE: ignore everything, then let specific file types back in.
+#
+#  Why an allowlist instead of "ignore *.mp4, *.mp3"?
+#    Any media format not listed here (.mkv, .webm, .m4v, .avi, .flac...)
+#    is ignored automatically. Nothing heavy can sneak into a commit, and the
+#    videos stay safely on the Storage Box.
+#
+#  To debug a file:  git check-ignore -v "<path>"
+#  To see ignored:   git status --ignored
+# ============================================================================
+
+
+# ----------------------------------------------------------------------------
+#  1. Ignore everything by default
+# ----------------------------------------------------------------------------
+*
+
+
+# ----------------------------------------------------------------------------
+#  2. ...but still descend into folders, so the rules below can match files
+#     inside them. (Git skips everything under an ignored folder.)
+# ----------------------------------------------------------------------------
+!*/
+
+
+# ----------------------------------------------------------------------------
+#  3. Repo housekeeping files
+# ----------------------------------------------------------------------------
+!.gitignore
+!.gitkeep
+!.editorconfig
+
+
+# ----------------------------------------------------------------------------
+#  4. Docs and notes
+# ----------------------------------------------------------------------------
+!*.md
+!*.txt
+
+
+# ----------------------------------------------------------------------------
+#  5. Metadata and captions
+#     .nfo is where the tags live, so it's the most important thing to version.
+#     .vtt/.srt are accessibility work, and worth keeping safe.
+# ----------------------------------------------------------------------------
+!*.nfo
+!*.vtt
+!*.srt
+
+
+# ----------------------------------------------------------------------------
+#  6. Artwork (posters, folder.jpg title cards, folder.png logo)
+#     The bracket patterns match any letter case (.jpg / .JPG / .Jpg), since
+#     git on Linux matches case-sensitively by default.
+# ----------------------------------------------------------------------------
+!*.[jJ][pP][gG]
+!*.[jJ][pP][eE][gG]
+!*.[pP][nN][gG]
+
+
+# ----------------------------------------------------------------------------
+#  7. Explicit "never" list (belt and braces)
+#     Already ignored by rule 1. Listed here so the intent is obvious to anyone
+#     reading this file later, including future-me.
+# ----------------------------------------------------------------------------
+*.mp4
+*.mp3
+*.mkv
+*.webm
+*.m4v
+*.avi
+*.mov
+*.flac
+*.part

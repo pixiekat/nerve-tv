@@ -1,0 +1,31 @@
+# ============================================================================
+#  NerveTV: .editorconfig
+#  Keeps the text files (README, notes, NFOs, captions) consistently formatted
+#  in any editor. See https://editorconfig.org
+# ============================================================================
+
+# top-most config: don't look in parent folders
+root = true
+
+# ----------------------------------------------------------------------------
+#  Defaults for every text file
+# ----------------------------------------------------------------------------
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# ----------------------------------------------------------------------------
+#  Markdown: two trailing spaces are a hard line break, so don't strip them
+# ----------------------------------------------------------------------------
+[*.md]
+trim_trailing_whitespace = false
+
+# ----------------------------------------------------------------------------
+#  Captions: some players are fussy, so leave cue whitespace as authored
+# ----------------------------------------------------------------------------
+[*.{vtt,srt}]
+trim_trailing_whitespace = false
