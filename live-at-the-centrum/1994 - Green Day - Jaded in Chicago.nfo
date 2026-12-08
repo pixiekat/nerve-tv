@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<musicvideo>
+  <plot />
+  <lockdata>false</lockdata>
+  <dateadded>2024-02-05 23:46:24</dateadded>
+  <title>Green Day  Jaded in Chicago - 1994</title>
+  <year>1994</year>
+  <premiered>2024-02-05</premiered>
+  <releasedate>2024-02-05</releasedate>
+  <runtime>74</runtime>
+  <studio />
+  <art>
+    <poster>/mnt/ata-TOSHIBA_DT01ACA200_96FA2MUAS/hetzner-storagebox/media-storagebox/nerve-tv/live-at-the-centrum/1994 - Green Day - Jaded in Chicago-poster.jpg</poster>
+  </art>
+  <isuserfavorite>false</isuserfavorite>
+  <playcount>0</playcount>
+  <watched>false</watched>
+  <resume>
+    <position>0</position>
+    <total>4418.80381</total>
+  </resume>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>h264</codec>
+        <micodec>h264</micodec>
+        <bitrate>228278</bitrate>
+        <width>534</width>
+        <height>360</height>
+        <aspect>89:60</aspect>
+        <aspectratio>89:60</aspectratio>
+        <framerate>29.97003</framerate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <default>True</default>
+        <forced>False</forced>
+        <duration>73</duration>
+        <durationinseconds>4418</durationinseconds>
+      </video>
+      <audio>
+        <codec>aac</codec>
+        <micodec>aac</micodec>
+        <bitrate>128000</bitrate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <channels>2</channels>
+        <samplingrate>44100</samplingrate>
+        <default>True</default>
+        <forced>False</forced>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+</musicvideo>
