@@ -24,6 +24,7 @@ like the shows on an early MTV or MuchMusic, not as dry genre buckets.
 - [ErsatzTV](#ersatztv)
 - [Version control](#version-control)
 - [Accessibility](#accessibility)
+- [Checking for gaps](#checking-for-gaps)
 - [Housekeeping and TODO](#housekeeping-and-todo)
 
 ---
@@ -73,46 +74,52 @@ power-ballad block or a number-ones countdown.
 
 | Folder | Strand | What lives here | Proposed host ✳ |
 |---|---|---|---|
-| `Rewind and Be Kind` | **Rewind & Be Kind** | The main 80s pop shelf (Paula Abdul, Belinda Carlisle, Genesis) | Mike & Chris (Vinyl Countdown energy) |
-| `Mall Madness` | **Mall Madness** | Teen-pop mall tour (Tiffany, Debbie Gibson, NKOTB) | TBD |
-| `Hair and Flair` | **Hair & Flair** | Glam and hair metal (Warrant, Skid Row, Honeymoon Suite) | Stella / Roxxy |
-| `Couples Skate` | **Couples Skate** | Power ballads and slow dances, roller-rink lights down | TBD |
-| `The Espresso Bar` | **The Espresso Bar** | Singer-songwriters and coffeehouse (Sophie B. Hawkins, Jewel, Michelle Branch, Anna Nalick) | Natasha |
-| `Butterfly Clips` | **Butterfly Clips** | Late-90s and TRL-era pop | TBD |
-| `Flannel Season` | **Flannel Season** | Grunge and 90s alt (Nirvana, Veruca Salt, Bush) | Elle D |
-| `Locobazooka` | **Locobazooka!** | Hard rock and nu metal (Godsmack, Drain STH, Kittie, Disturbed) | Roxxy, The Metal Mistress |
-| `Swiss Army Romance` | **Swiss Army Romance** | Emo and Tooth & Nail (Dashboard Confessional, Underoath, MxPx) | Zombie Boy George |
-| `Summersault` | **Summersault** | Can-con (Matthew Good, Finger Eleven, Our Lady Peace) | Rayna |
-| `Boiz in Makeup` | **Boiz in Makeup** | Glam, androgyny and industrial goth-pop (Placebo, Orgy, Vast) | Carrie Webb |
-| `Columbia House Club` | **Columbia House Club** | 90s country (Blackhawk, Neal McCoy, Clint Black, Reba) | TBD |
-| `Live at the Centrum` | **Live at the Centrum** | Full concerts and live sets | Danielle |
-| `Al TV` | **Al TV** | Novelty and parody ("Weird Al" Yankovic) | TBD |
+| `rewind-and-be-kind/` | **Rewind & Be Kind** | The main 80s pop shelf (Paula Abdul, Belinda Carlisle, Genesis) | Mike & Chris (Vinyl Countdown energy) |
+| `mall-madness/` | **Mall Madness** | Teen-pop mall tour (Tiffany, Debbie Gibson, NKOTB) | TBD |
+| `hair-and-flair/` | **Hair & Flair** | Glam and hair metal (Warrant, Skid Row, Honeymoon Suite) | Stella / Roxxy |
+| `couples-skate/` | **Couples Skate** | Power ballads and slow dances, roller-rink lights down | TBD |
+| `the-espresso-bar/` | **The Espresso Bar** | Singer-songwriters and coffeehouse (Sophie B. Hawkins, Jewel, Michelle Branch, Anna Nalick) | Natasha |
+| `butterfly-clips/` | **Butterfly Clips** | Late-90s and TRL-era pop | TBD |
+| `flannel-season/` | **Flannel Season** | Grunge and 90s alt (Nirvana, Veruca Salt, Bush) | Elle D |
+| `locobazooka/` | **Locobazooka!** | *(planned)* Hard rock and festival-era metal (Godsmack, Drain STH, Kittie). May fold into Nerve Loud | Roxxy, The Metal Mistress |
+| `nerve-loud/` | **Nerve Loud** | The heavy shelf: nu metal and beyond (Korn). Pairs with Flannel Season for a mega block | TBD |
+| `breaking-music/` | **Breaking Music** | *(planned)* New releases, a rolling "just added" shelf. Early-morning slot, between Travis's overnight and the E&J cold open | Travis |
+| `swiss-army-romance/` | **Swiss Army Romance** | Emo and Tooth & Nail (Dashboard Confessional, Underoath, MxPx) | Zombie Boy George |
+| `summersault/` | **Summersault** | Can-con (Matthew Good, Finger Eleven, Our Lady Peace) | Rayna |
+| `boiz-in-makeup/` | **Boiz in Makeup** | Glam, androgyny and industrial goth-pop (Placebo, Orgy, Vast) | Carrie Webb |
+| `columbia-house-club/` | **Columbia House Club** | 90s country (Blackhawk, Neal McCoy, Clint Black, Reba) | TBD |
+| `live-at-the-centrum/` | **Live at the Centrum** | Full concerts and live sets | Danielle |
+| `al-tv/` | **Al TV** | Novelty and parody (Weird Al Yankovic) | TBD |
 
-> **Folder names vs. display names:** folder names leave out `&` and `!` so they
-> stay easy to type in a shell. The "pretty" names (with `&` and `!`) go in
-> Jellyfin collection names and ErsatzTV channel graphics.
+> **Folder names vs. display names:** folders use **kebab-case** (lowercase,
+> hyphens, no `&` or `!`), matching the `nerve-tv` root, so they're quick to
+> move between in a shell. The pretty names live in Jellyfin collections,
+> metadata and ErsatzTV channel graphics. Folders are backstage only.
+>
+> **Files keep their spaces** (`YYYY - Artist - Title.ext`), since that's what
+> scrapers and NFO matching expect.
 
 ---
 
 ## Directory layout
 
 ```
-Media/
-└── NerveTV/
+media-storagebox/
+└── nerve-tv/
     ├── .editorconfig                   # formatting rules for text files
     ├── .gitignore                      # allowlist: text + artwork only, no media
     ├── folder.png                      # library artwork (NerveTV logo)
     ├── README.md                       # you are here
-    ├── Rewind and Be Kind/
+    ├── rewind-and-be-kind/
     │   ├── folder.jpg                  # strand title card
-    │   ├── Martika - Toy Soldiers.mp4
-    │   ├── Martika - Toy Soldiers.nfo
-    │   ├── Martika - Toy Soldiers.en.vtt
-    │   └── Martika - Toy Soldiers-poster.jpg
-    ├── Mall Madness/
-    ├── Hair and Flair/
+    │   ├── 1989 - Martika - Toy Soldiers.mp4
+    │   ├── 1989 - Martika - Toy Soldiers.nfo
+    │   ├── 1989 - Martika - Toy Soldiers.en.vtt
+    │   └── 1989 - Martika - Toy Soldiers-folder.jpg
+    ├── mall-madness/
+    ├── hair-and-flair/
     ├── ...
-    └── Al TV/
+    └── al-tv/
 ```
 
 Each strand folder gets its own `folder.jpg` title card, so browsing in Jellyfin
@@ -125,37 +132,61 @@ feels like flipping through programme idents.
 **Base pattern:**
 
 ```
-Artist - Title.ext
+YYYY - Artist - Title.ext
 ```
+
+```
+1987 - Tiffany - I Think We're Alone Now.mp4
+1989 - Martika - Toy Soldiers.mp4
+1989 - Paula Abdul - Cold Hearted.mp4
+```
+
+**Why the year comes first:**
+
+- `ls` sorts **by era first, then alphabetically by artist** within each year,
+  so every strand browses like a timeline.
+- The year is the **single's release year**, not the album's and not the chart
+  peak (e.g. Paula Abdul "Straight Up" is 1988, even though it hit No. 1 in
+  1989). It's easy to look up and doesn't drift.
+- It matches the NFO's `<year>`, so there's one fact to keep consistent.
+- Every video should have an NFO, so Jellyfin takes the display title from
+  `<title>` and the year prefix never leaks into the on-screen name.
 
 **Alternate versions.** This matches the film library's house rule, where the
 unsuffixed file is the main or original version:
 
 ```
-Artist - Title - <Version>.ext
+YYYY - Artist - Title - <Version>.ext
 ```
 
 ```
-"Weird Al" Yankovic - The Night Santa Went Crazy.mp4                  # original video
-"Weird Al" Yankovic - The Night Santa Went Crazy - Animated Version.mp4
-"Weird Al" Yankovic - The Night Santa Went Crazy - Lego Version.mp4
+1996 - Weird Al Yankovic - The Night Santa Went Crazy - Animated Version.mp4
+1996 - Weird Al Yankovic - The Night Santa Went Crazy - Home Video Version.mp4
+1996 - Weird Al Yankovic - The Night Santa Went Crazy - Lego Version.mp4
 ```
+
+> Versions keep the **original** video's year, even if the version itself came
+> later, so they sort together next to the original.
 
 **Sidecar files.** These share the video's base name:
 
 | Suffix | What it is |
 |---|---|
 | `.nfo` | Metadata (see below) |
-| `-poster.jpg` | Thumbnail or poster |
+| `-folder.jpg` | Thumbnail (see note below: **not** `-poster.jpg`) |
 | `.en.vtt` | English subtitles or captions |
 | `.en.default.vtt` | English subtitles, marked as the default track |
-| `.en.sdh.vtt` | *(proposed)* SDH captions with sound cues, for hard-of-hearing viewers |
+| `.en.sdh.vtt` | SDH captions with sound cues, for hard-of-hearing viewers (language first, then flags) |
 
-**Live sets** add the venue and year:
+> **Why `-folder.jpg` and not `-poster.jpg`?** In the Jellyfin music videos
+> library, `-folder.jpg` is what makes the thumbnail show up when browsing.
+> With `-poster.jpg`, the item shows as plain text. Don't "tidy" these back.
+
+**Live sets** use the year of the performance and add the venue:
 
 ```
-Artist - Live at <Venue> (<Year>).ext
-Green Day - Live at Jaded in Chicago (1994).mp4
+YYYY - Artist - Live at <Venue>.ext
+1994 - Green Day - Live at Jaded in Chicago.mp4
 ```
 
 ---
@@ -279,7 +310,7 @@ slot, the programme **floods** its pool of videos in shuffled order.
 
 ```text
 # one strand (by folder): the backbone of each programme
-type:musicvideo AND library_name:"NerveTV" AND path:"Locobazooka"
+type:musicvideo AND library_name:"NerveTV" AND path:"locobazooka"
 
 # a themed special from any strand
 type:musicvideo AND library_name:"NerveTV" AND tag:"power ballad"
@@ -302,7 +333,7 @@ alternate schedule.
 
 ## Version control
 
-The `NerveTV/` folder is also a git repo, so everything **except the media**
+The `nerve-tv/` folder is also a git repo, so everything **except the media**
 gets versioned: READMEs, notes, NFOs, captions and artwork. The videos never
 leave the Storage Box.
 
@@ -328,7 +359,7 @@ dotfiles (`.gitignore`, `.gitkeep`, `.editorconfig`).
 ### Empty strands and `.gitkeep`
 
 Git doesn't track empty folders, so a strand with no videos yet (e.g.
-`Columbia House Club/`) needs a `.gitkeep` to exist in the repo:
+`columbia-house-club/`) needs a `.gitkeep` to exist in the repo:
 
 ```bash
 # add a .gitkeep to every empty folder (skipping .git itself)
@@ -342,22 +373,45 @@ find . -type d -empty -not -path './.git*' -exec touch {}/.gitkeep \;
 git status --ignored
 
 # explain WHY a file is or isn't ignored (shows the matching rule)
-git check-ignore -v "Mall Madness/Tiffany - I Think We're Alone Now.mp4"
+git check-ignore -v "mall-madness/1987 - Tiffany - I Think We're Alone Now.mp4"
 ```
 
 ### Repo on a mounted Storage Box
 
-Running git directly on a network mount (sshfs, CIFS) works, but it can be slow
-and fussy about locks and permissions. A tidy alternative is to keep the
-`.git` folder on local disk and point it at the mounted folder:
+The files live on the Storage Box (rclone-mounted), but the git history lives on
+local disk on **Naelaedra**. Running git directly on a network mount is slow and
+fussy about locks, so the two are split:
+
+| Path (Naelaedra) | Holds |
+|---|---|
+| `~/mnt/media-storagebox/nerve-tv/` | **The files** (working tree) plus a tiny `.git` *file* pointing at the history |
+| `~/webdev/projects/github/pixiekat/nerve-tv/.git` | **Only the history.** No files ever live here. |
 
 ```bash
-# one-time setup: git metadata lives locally, the work tree is the mount
-git init --separate-git-dir="$HOME/repos/nervetv.git" /path/to/storagebox/media/NerveTV
+# ── one-time setup ──────────────────────────────────────────────────────────
+GD=/home/katy/webdev/projects/github/pixiekat/nerve-tv/.git   # history
+WT=/home/katy/mnt/media-storagebox/nerve-tv                   # files
+
+# 1. history stays local, files stay on the mount
+git init --separate-git-dir="$GD" "$WT"
+
+# 2. IMPORTANT: tell the history where its files are. Without this, running git
+#    from the webdev folder thinks the (empty) webdev folder is the working
+#    tree and reports every file as deleted.
+git --git-dir="$GD" config core.worktree "$WT"
 ```
 
-Git leaves a small `.git` *file* (not a folder) in `NerveTV/` that points at the
-local repo, so every normal command still works from inside the folder.
+**Rules of thumb:**
+
+- **Work from the mount** (`~/mnt/media-storagebox/nerve-tv`) on Naelaedra.
+- **Don't run git over SSH on the Storage Box.** The `.git` pointer holds a
+  Naelaedra path, and the box's restricted shell has no git anyway.
+- **Tyrande has no repo.** Jellyfin there reads and writes the same files
+  through its own mount. Anything it changes shows up on Naelaedra as an
+  ordinary modified file, after rclone's directory cache catches up (about
+  5 minutes by default).
+- **Morning check:** `git status` shows whether Jellyfin's overnight jobs
+  rewrote any NFOs. `git restore` undoes them, `git diff` shows what changed.
 
 ---
 
@@ -375,13 +429,49 @@ local repo, so every normal command still works from inside the folder.
 
 ---
 
+## Checking for gaps
+
+A read-only check that lists videos missing an NFO, thumbnail or captions, plus
+strands with no title card. Run it from the `nerve-tv` root.
+
+```bash
+#!/usr/bin/env bash
+# ---------------------------------------------------------------------------
+# nervetv-check.sh: list videos missing an NFO, thumbnail or captions
+# Read-only: it never changes anything.
+# ---------------------------------------------------------------------------
+shopt -s nullglob
+
+echo "Checking NerveTV strands............"
+for video in */*.mp4; do
+  base="${video%.mp4}"                      # path without the extension
+  missing=()
+  [[ -f "$base.nfo" ]]        || missing+=("nfo")
+  [[ -f "$base-folder.jpg" ]] || missing+=("thumbnail")
+  vtts=("$base".*vtt)                       # any caption file, any flags
+  (( ${#vtts[@]} ))           || missing+=("captions")
+  (( ${#missing[@]} )) && printf '  %-70s %s\n' "$video" "${missing[*]}"
+done
+
+for strand in */; do
+  [[ -f "$strand/folder.jpg" || -f "$strand/folder.png" ]] \
+    || echo "  no title card: $strand"
+done
+echo "Checking NerveTV strands............ done!"
+```
+
+---
+
 ## Housekeeping and TODO
 
-- [ ] Rename `MusicVideos/` to `NerveTV/` and re-point the Jellyfin library
-- [ ] Map old folders to new strands (`We Love The 80s` → `Rewind and Be Kind`, etc.)
-- [ ] Fix `Green Day  Jaded in Chicago - 1994` (double space and naming)
-- [ ] Add the missing `-poster.jpg` for Sophie B. Hawkins
-- [ ] Rename Weird Al alternate versions to the ` - <Version>` pattern
+- [ ] Rename `MusicVideos/` to `nerve-tv/` and re-point the Jellyfin library
+- [x] Map old folders to new strands (`We Love The 80s` → `rewind-and-be-kind/`, etc.)
+- [x] Fix `Green Day  Jaded in Chicago - 1994` (double space and naming)
+- [x] Rename existing videos (and their sidecars) to `YYYY - Artist - Title`
+- [x] Rename Weird Al alternate versions to the ` - <Version>` pattern
+- [ ] Rename remaining `-poster.jpg` thumbnails to `-folder.jpg`
+- [ ] Rename Blondie's `.sdh.en.vtt` to `.en.sdh.vtt`
+- [ ] Decide whether Locobazooka stays its own strand or folds into Nerve Loud
 - [ ] Make a `folder.jpg` title card for each strand
 - [ ] Confirm or replace the proposed hosts
 - [ ] Decide whether full concerts stay here or get their own library
