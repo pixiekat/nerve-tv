@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<musicvideo>
+  <plot />
+  <lockdata>false</lockdata>
+  <dateadded>2025-11-07 19:43:01</dateadded>
+  <title>What Does It Take</title>
+  <year>1986</year>
+  <premiered>1986-02-14</premiered>
+  <releasedate>1986-02-14</releasedate>
+  <runtime>4</runtime>
+  <studio />
+  <art>
+    <poster>/mnt/ata-TOSHIBA_DT01ACA200_96FA2MUAS/hetzner-storagebox/media-storagebox/nerve-tv/hair-and-flair/1986 - Honeymoon Suite - What Does It Take-poster.jpg</poster>
+  </art>
+  <isuserfavorite>false</isuserfavorite>
+  <playcount>0</playcount>
+  <watched>false</watched>
+  <resume>
+    <position>0</position>
+    <total>249.983067</total>
+  </resume>
+  <artist>Honeymoon Suite</artist>
+  <album>The Big Prize</album>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>av1</codec>
+        <micodec>av1</micodec>
+        <bitrate>163703</bitrate>
+        <width>640</width>
+        <height>360</height>
+        <aspect>16:9</aspect>
+        <aspectratio>16:9</aspectratio>
+        <framerate>29.97003</framerate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <default>True</default>
+        <forced>False</forced>
+        <duration>4</duration>
+        <durationinseconds>249</durationinseconds>
+      </video>
+    </streamdetails>
+  </fileinfo>
+  <youtubemetadataid>CPkuZBOts7Y</youtubemetadataid>
+</musicvideo>
