@@ -79,17 +79,63 @@ power-ballad block or a number-ones countdown.
 | `hair-and-flair/` | **Hair & Flair** | Glam and hair metal (Warrant, Skid Row, Honeymoon Suite) | Stella / Roxxy |
 | `couples-skate/` | **Couples Skate** | Power ballads and slow dances, roller-rink lights down | TBD |
 | `the-espresso-bar/` | **The Espresso Bar** | Singer-songwriters and coffeehouse (Sophie B. Hawkins, Jewel, Michelle Branch, Anna Nalick) | Natasha |
-| `butterfly-clips/` | **Butterfly Clips** | Late-90s and TRL-era pop | TBD |
+| `butterfly-clips/` | **Butterfly Clips** | Late-90s/early-00s teen pop and girl groups (Dream, Willa Ford) | TBD |
+| `trl-jamz/` | **TRL Jamz** | R&B and hip-pop crossover from the countdown era (Eve, Blu Cantrell). **Bridge strand:** pairs with Yo! Nerve Raps *or* Butterfly Clips | TBD |
+| `yo-nerve-raps/` | **Yo! Nerve Raps** | 90s hip-hop (Onyx, The Notorious B.I.G., Warren G and Nate Dogg, Bone Thugs-n-Harmony) | TBD |
 | `flannel-season/` | **Flannel Season** | Grunge and 90s alt (Nirvana, Veruca Salt, Bush) | Elle D |
 | `locobazooka/` | **Locobazooka!** | *(planned)* Hard rock and festival-era metal (Godsmack, Drain STH, Kittie). May fold into Nerve Loud | Roxxy, The Metal Mistress |
 | `nerve-loud/` | **Nerve Loud** | The heavy shelf: nu metal and beyond (Korn). Pairs with Flannel Season for a mega block | TBD |
 | `breaking-music/` | **Breaking Music** | *(planned)* New releases, a rolling "just added" shelf. Early-morning slot, between Travis's overnight and the E&J cold open | Travis |
+| `sk8er-boi/` | **Sk8er Boi** | Pop-punk era (MxPx, Blink-182, Sum 41, New Found Glory, Avril) | TBD |
 | `swiss-army-romance/` | **Swiss Army Romance** | Emo and Tooth & Nail (Dashboard Confessional, Underoath, MxPx) | Zombie Boy George |
 | `summersault/` | **Summersault** | Can-con (Matthew Good, Finger Eleven, Our Lady Peace) | Rayna |
-| `boiz-in-makeup/` | **Boiz in Makeup** | Glam, androgyny and industrial goth-pop (Placebo, Orgy, Vast) | Carrie Webb |
+| `boiz-in-makeup/` | **Boiz in Makeup** | Glam, androgyny and industrial goth-pop (Nine Inch Nails, Placebo, Orgy, Vast) | Carrie Webb |
 | `columbia-house-club/` | **Columbia House Club** | 90s country (Blackhawk, Neal McCoy, Clint Black, Reba) | TBD |
-| `live-at-the-centrum/` | **Live at the Centrum** | Full concerts and live sets | Danielle |
+| `180-minutes/` | **180 Minutes** | Single live performances: TV spots, in-studio and acoustic sets (The Verve Pipe on *The Jenny McCarthy Show*). A nod to *120 Minutes*, only longer | **Danielle** (canon) |
+| `live-at-the-centrum/` | **Live at the Centrum** | Full concerts | TBD |
 | `al-tv/` | **Al TV** | Novelty and parody (Weird Al Yankovic) | TBD |
+
+### Strand combinations
+
+Strands are building blocks; **shows** are mixes of them. Some strands exist
+specifically so they can combine cleanly with others.
+
+| Block | Strands | Notes |
+|---|---|---|
+| **Alt Nation** | `flannel-season` + `summersault` + `boiz-in-makeup` + `locobazooka` | 90s alternative rotation |
+| **Flannel + Loud** | `flannel-season` + `nerve-loud` | Grunge into nu metal, the mega block |
+| **Hip-Hop & R&B** | `yo-nerve-raps` + `trl-jamz` | No teen pop: that's why TRL Jamz is its own strand |
+| **True TRL** | `butterfly-clips` + `trl-jamz` + `sk8er-boi` | The real countdown: boybands, R&B and pop-punk sharing one Top 10 |
+| **Warped Tour** | `sk8er-boi` + `swiss-army-romance` | Pop-punk into emo |
+| **80s Saturday Night** | `rewind-and-be-kind` + `mall-madness` + `hair-and-flair` | |
+| **Late-Night Wind-Down** | `couples-skate` + `the-espresso-bar` | |
+| **Live from the Café** | `the-espresso-bar` + `180-minutes` | Coffeehouse videos interleaved with live performances |
+
+```text
+# example: Hip-Hop & R&B block
+type:musicvideo AND library_name:"NerveTV" AND (path:"yo-nerve-raps" OR path:"trl-jamz")
+```
+
+### Weekend late night
+
+| Night | Show | Strands | Host |
+|---|---|---|---|
+| **Saturday** | **Live and Loud** (4 hours, uncensored) | `nerve-loud` + `locobazooka` (+ `hair-and-flair` for an 80s hour) | **VJ Nikki** (canon) + special musical guests |
+| **Sunday** | **180 Minutes** (alt rock, pre-taped) | `180-minutes` live performances woven into `flannel-season` + `boiz-in-makeup` + `summersault` | **Danielle** (canon) |
+
+> *Live and Loud:* "Saturday nights is the time to get loud with the best in
+> metal; hosted by VJ Nikki and special musical guests. Live, loud, uncensored
+> hard rock and metal for four hours."
+
+**Uncensored means `explicit` is allowed here.** Live and Loud is the one block
+that *doesn't* filter out the `explicit` tag. Every other block uses the
+daytime-safe pool.
+
+```text
+# Live and Loud: no explicit filter, still skips photosensitivity risks
+type:musicvideo AND library_name:"NerveTV" AND (path:"nerve-loud" OR path:"locobazooka")
+  AND NOT tag:"flashing lights"
+```
 
 > **Folder names vs. display names:** folders use **kebab-case** (lowercase,
 > hyphens, no `&` or `!`), matching the `nerve-tv` root, so they're quick to
