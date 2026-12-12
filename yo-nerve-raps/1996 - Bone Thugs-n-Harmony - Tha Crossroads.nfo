@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<musicvideo>
+  <plot />
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-08 18:44:28</dateadded>
+  <title>1996 - Bone Thugs-n-Harmony - Tha Crossroads</title>
+  <runtime>5</runtime>
+  <studio />
+  <art>
+    <poster>/mnt/ata-TOSHIBA_DT01ACA200_96FA2MUAS/hetzner-storagebox/media-storagebox/nerve-tv/yo-nerve-raps/1996 - Bone Thugs-n-Harmony - Tha Crossroads-folder.jpg</poster>
+  </art>
+  <isuserfavorite>false</isuserfavorite>
+  <playcount>1</playcount>
+  <watched>true</watched>
+  <lastplayed>2026-12-09 09:21:56</lastplayed>
+  <resume>
+    <position>0</position>
+    <total>275.574422</total>
+  </resume>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>h264</codec>
+        <micodec>h264</micodec>
+        <bitrate>986728</bitrate>
+        <width>854</width>
+        <height>480</height>
+        <aspect>16:9</aspect>
+        <aspectratio>16:9</aspectratio>
+        <framerate>30</framerate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <default>True</default>
+        <forced>False</forced>
+        <duration>4</duration>
+        <durationinseconds>275</durationinseconds>
+      </video>
+      <audio>
+        <codec>aac</codec>
+        <micodec>aac</micodec>
+        <bitrate>128011</bitrate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <channels>2</channels>
+        <samplingrate>44100</samplingrate>
+        <default>True</default>
+        <forced>False</forced>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+</musicvideo>

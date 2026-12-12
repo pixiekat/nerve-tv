@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<musicvideo>
+  <plot />
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-08 23:58:10</dateadded>
+  <title>In The Ghetto</title>
+  <year>1969</year>
+  <premiered>1969-04-14</premiered>
+  <releasedate>1969-04-14</releasedate>
+  <runtime>3</runtime>
+  <art>
+    <poster>/mnt/ata-TOSHIBA_DT01ACA200_96FA2MUAS/hetzner-storagebox/media-storagebox/nerve-tv/vh1-jukebox/1969 - Elvis Presley - In The Ghetto-folder.jpg</poster>
+  </art>
+  <isuserfavorite>false</isuserfavorite>
+  <playcount>1</playcount>
+  <watched>true</watched>
+  <lastplayed>2026-12-12 18:19:54</lastplayed>
+  <resume>
+    <position>0</position>
+    <total>167.717732</total>
+  </resume>
+  <artist>Elvis Presley</artist>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>h264</codec>
+        <micodec>h264</micodec>
+        <bitrate>134562</bitrate>
+        <width>640</width>
+        <height>480</height>
+        <aspect>4:3</aspect>
+        <aspectratio>4:3</aspectratio>
+        <framerate>30</framerate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <default>True</default>
+        <forced>False</forced>
+        <duration>2</duration>
+        <durationinseconds>167</durationinseconds>
+      </video>
+      <audio>
+        <codec>aac</codec>
+        <micodec>aac</micodec>
+        <bitrate>127999</bitrate>
+        <language>eng</language>
+        <scantype>progressive</scantype>
+        <channels>2</channels>
+        <samplingrate>44100</samplingrate>
+        <default>True</default>
+        <forced>False</forced>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+</musicvideo>

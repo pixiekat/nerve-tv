@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<musicvideo>
+  <plot />
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-08 18:33:57</dateadded>
+  <title>1994 - Nine Inch Nails - Closer</title>
+  <runtime>5</runtime>
+  <art>
+    <poster>/mnt/ata-TOSHIBA_DT01ACA200_96FA2MUAS/hetzner-storagebox/media-storagebox/nerve-tv/boiz-in-makeup/1994 - Nine Inch Nails - Closer-folder.jpg</poster>
+  </art>
+  <isuserfavorite>false</isuserfavorite>
+  <playcount>0</playcount>
+  <watched>false</watched>
+  <resume>
+    <position>0</position>
+    <total>281.75093</total>
+  </resume>
+  <fileinfo>
+    <streamdetails>
+      <subtitle>
+        <codec>webvtt</codec>
+        <micodec>webvtt</micodec>
+        <language>eng</language>
+        <scantype>progressive</scantype>
+        <default>False</default>
+        <forced>False</forced>
+      </subtitle>
+      <video>
+        <codec>h264</codec>
+        <micodec>h264</micodec>
+        <bitrate>391083</bitrate>
+        <width>640</width>
+        <height>480</height>
+        <aspect>4:3</aspect>
+        <aspectratio>4:3</aspectratio>
+        <framerate>23.976025</framerate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <default>True</default>
+        <forced>False</forced>
+        <duration>4</duration>
+        <durationinseconds>281</durationinseconds>
+      </video>
+      <audio>
+        <codec>aac</codec>
+        <micodec>aac</micodec>
+        <bitrate>127999</bitrate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <channels>2</channels>
+        <samplingrate>44100</samplingrate>
+        <default>True</default>
+        <forced>False</forced>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+</musicvideo>

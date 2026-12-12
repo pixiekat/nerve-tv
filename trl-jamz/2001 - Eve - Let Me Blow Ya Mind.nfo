@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<musicvideo>
+  <plot />
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-08 18:49:16</dateadded>
+  <title>Let Me Blow Ya Mind</title>
+  <year>2001</year>
+  <premiered>2001-04-02</premiered>
+  <releasedate>2001-04-02</releasedate>
+  <runtime>4</runtime>
+  <art>
+    <poster>/mnt/ata-TOSHIBA_DT01ACA200_96FA2MUAS/hetzner-storagebox/media-storagebox/nerve-tv/trl-jamz/2001 - Eve - Let Me Blow Ya Mind-folder.jpg</poster>
+  </art>
+  <isuserfavorite>false</isuserfavorite>
+  <playcount>1</playcount>
+  <watched>true</watched>
+  <lastplayed>2026-12-08 20:18:15</lastplayed>
+  <resume>
+    <position>0</position>
+    <total>246.270839</total>
+  </resume>
+  <artist>Eve</artist>
+  <fileinfo>
+    <streamdetails>
+      <subtitle>
+        <codec>webvtt</codec>
+        <micodec>webvtt</micodec>
+        <language>eng</language>
+        <scantype>progressive</scantype>
+        <default>False</default>
+        <forced>False</forced>
+      </subtitle>
+      <video>
+        <codec>h264</codec>
+        <micodec>h264</micodec>
+        <bitrate>634324</bitrate>
+        <width>854</width>
+        <height>480</height>
+        <aspect>16:9</aspect>
+        <aspectratio>16:9</aspectratio>
+        <framerate>23.976025</framerate>
+        <language>und</language>
+        <scantype>progressive</scantype>
+        <default>True</default>
+        <forced>False</forced>
+        <duration>4</duration>
+        <durationinseconds>246</durationinseconds>
+      </video>
+      <audio>
+        <codec>aac</codec>
+        <micodec>aac</micodec>
+        <bitrate>127999</bitrate>
+        <language>eng</language>
+        <scantype>progressive</scantype>
+        <channels>2</channels>
+        <samplingrate>44100</samplingrate>
+        <default>True</default>
+        <forced>False</forced>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+</musicvideo>
